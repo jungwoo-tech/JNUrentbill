@@ -1,0 +1,211 @@
+{
+  "source_file": "rrealdata.xlsx",
+  "target": "월세",
+  "target_description": "월세비용 + 관리비",
+  "unit": "만원",
+  "sample_count": 509,
+  "removed_rows": 41,
+  "train_count": 407,
+  "test_count": 102,
+  "model_type": "MLPRegressor (1 hidden layer, 6 units)",
+  "features": [
+    "방_층",
+    "건물_층",
+    "보증금",
+    "전용면적",
+    "방개수",
+    "연식",
+    "대학교와의_거리",
+    "방향남동향",
+    "방향남서향",
+    "방향남향",
+    "엘리베이터_유무1"
+  ],
+  "ranges": {
+    "방_층": [
+      1.0,
+      19.0
+    ],
+    "건물_층": [
+      2.0,
+      19.0
+    ],
+    "보증금": [
+      50.0,
+      1000.0
+    ],
+    "전용면적": [
+      11.0,
+      45.0
+    ],
+    "방개수": [
+      1.0,
+      2.0
+    ],
+    "연식": [
+      1.0,
+      40.0
+    ],
+    "대학교와의_거리": [
+      195.0282317,
+      5331.999848
+    ],
+    "방향남동향": [
+      0.0,
+      1.0
+    ],
+    "방향남서향": [
+      0.0,
+      1.0
+    ],
+    "방향남향": [
+      0.0,
+      1.0
+    ],
+    "엘리베이터_유무1": [
+      0.0,
+      1.0
+    ]
+  },
+  "defaults": {
+    "room_type": "원룸",
+    "deposit": 200.0,
+    "area": 22.44,
+    "age": 11,
+    "floor": 3,
+    "building_floors": 4,
+    "distance": 1040.893729,
+    "direction": "남향",
+    "elevator": false
+  },
+  "data_audit": {
+    "original_rows": 550,
+    "duplicate_rows_removed": 41,
+    "missing_rows_removed_after_deduplication": 0,
+    "missing_cells_by_column": {
+      "월세": 0,
+      "방_층": 0,
+      "건물_층": 0,
+      "보증금": 0,
+      "전용면적": 0,
+      "방개수": 0,
+      "연식": 0,
+      "대학교와의_거리": 0,
+      "주택종류명일반원룸": 0,
+      "방향남동향": 0,
+      "방향남서향": 0,
+      "방향남향": 0,
+      "엘리베이터_유무1": 0
+    },
+    "invalid_rows": 0,
+    "observed_ranges": {
+      "월세": [
+        18.0,
+        70.0
+      ],
+      "방_층": [
+        1.0,
+        19.0
+      ],
+      "건물_층": [
+        2.0,
+        19.0
+      ],
+      "보증금": [
+        0.0,
+        1000.0
+      ],
+      "전용면적": [
+        11.0,
+        50.0
+      ],
+      "방개수": [
+        1.0,
+        2.0
+      ],
+      "연식": [
+        1.0,
+        40.0
+      ],
+      "대학교와의_거리": [
+        195.0282317,
+        5331.999848
+      ],
+      "주택종류명일반원룸": [
+        0.0,
+        1.0
+      ],
+      "방향남동향": [
+        0.0,
+        1.0
+      ],
+      "방향남서향": [
+        0.0,
+        1.0
+      ],
+      "방향남향": [
+        0.0,
+        1.0
+      ],
+      "엘리베이터_유무1": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "scikit_learn_version": "1.8.0",
+  "metrics": {
+    "MAE": 3.164,
+    "RMSE": 4.424,
+    "R2": 0.77
+  },
+  "importance": [
+    {
+      "name": "건물 연식",
+      "mae_increase_mean": 2.0059,
+      "mae_increase_std": 0.2007
+    },
+    {
+      "name": "주거 형태(방 개수)",
+      "mae_increase_mean": 1.9792,
+      "mae_increase_std": 0.279
+    },
+    {
+      "name": "보증금",
+      "mae_increase_mean": 1.6754,
+      "mae_increase_std": 0.233
+    },
+    {
+      "name": "대학교와의 거리",
+      "mae_increase_mean": 0.2658,
+      "mae_increase_std": 0.1169
+    },
+    {
+      "name": "집 방향",
+      "mae_increase_mean": 0.2246,
+      "mae_increase_std": 0.1132
+    },
+    {
+      "name": "거주 층수",
+      "mae_increase_mean": 0.1925,
+      "mae_increase_std": 0.0787
+    },
+    {
+      "name": "전용면적",
+      "mae_increase_mean": 0.1209,
+      "mae_increase_std": 0.0499
+    },
+    {
+      "name": "엘리베이터 유무",
+      "mae_increase_mean": 0.0805,
+      "mae_increase_std": 0.081
+    },
+    {
+      "name": "건물 전체 층수",
+      "mae_increase_mean": 0.0182,
+      "mae_increase_std": 0.0171
+    }
+  ],
+  "trained_at_utc": "2026-11-30T13:01:45.960879+00:00",
+  "model_sha256": "5cda9d1000d77e1aac7abb6dea5b687a5ef4265d7ac4d467ded43e8bcda71e1a"
+}

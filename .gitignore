@@ -1,0 +1,19 @@
+# 비공개 학습 원본과 로컬 실행 환경
+/data/
+*.xlsx
+*.xls
+*.txt~
+*.RData
+*.Rhistory
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+playwright-report/
+test-results/
+.DS_Store
+.streamlit/secrets.toml
+/artifacts/tmp*/

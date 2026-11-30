@@ -1,0 +1,11 @@
+.git
+.venv
+.venv*
+__pycache__
+.pytest_cache
+.vscode
+data/
+*.xlsx
+*.xls
+.env
+.env.*

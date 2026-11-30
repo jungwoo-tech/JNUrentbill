@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: university-rent-predictor
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
